@@ -1,4 +1,4 @@
-# Roch
+
 
 Give a topic. Get a coherent short story with a real lesson, plus a scene-by-scene breakdown — powered by Google Gemini (pretrained).
 
